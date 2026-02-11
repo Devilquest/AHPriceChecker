@@ -1,0 +1,13 @@
+-- Local vendor price database (optional)
+-- This file is loaded by the addon. You can replace its contents with your own database.
+-- If you don't have a custom database, you can leave this file empty or with just comments.
+-- 
+-- Format:
+-- AHPriceChecker_Data = {
+--     [itemID] = {
+--         ["itemName"] = "Item Name",  -- Optional, only for readability
+--         ["vendorPrice"] = price_in_copper,  -- Required
+--     },
+-- }
+--
+-- Note: Only vendorPrice is used by the addon. itemName is optional and just for reference.

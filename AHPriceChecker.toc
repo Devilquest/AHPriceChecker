@@ -1,0 +1,9 @@
+## Interface: 11200
+## Title: AH Price Checker
+## Author: Devilquest
+## Version: 1.0.0
+## Notes: Marks items in the auction house with a buyout price lower than the vendor price.
+
+AHPriceChecker_Constants.lua
+AHPriceChecker_VendorPrices.lua
+AHPriceChecker.lua
